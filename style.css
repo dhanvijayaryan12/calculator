@@ -8,6 +8,7 @@ body{
     height: 100vh;
     width: 100%;
     place-items: center;
+    background-color: antiquewhite;
 }
 .calculator{
     width: 240px;
@@ -41,12 +42,15 @@ background-color: antiquewhite;
     cursor: pointer;
 }
 button:hover{
-    background-color: #d4d4d4;
+    background-color: #6f3939;
 }
 .eg{
-    background-color: #b6e0ec;
+    background-color: #2b859e;
 
 }
 .eg:hover{
-    background-color: #aad9e6;
+    background-color: #040404;
+}
+script{
+    display: none;
 }
